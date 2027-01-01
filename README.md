@@ -27,3 +27,5 @@ A Korean B2B sales what-if simulator: macro drivers to orders, revenue and profi
 글꼴: Pretendard, Archivo (SIL Open Font License, `OFL.md`). 3D: three.js (MIT).
 
 작성 · 문의 woong7979@gmail.com
+
+같은 시리즈: [KAM 관리 시스템](https://saas-kam-pilot.vercel.app), [B2B QUEST 게임](https://b2b-quest-game.vercel.app)
